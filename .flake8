@@ -1,0 +1,35 @@
+[flake8]
+# Configuração do Flake8 - Linter Python
+
+# Tamanho máximo de linha (alinhado com Black)
+max-line-length = 88
+
+# Nível de complexidade ciclomática (McCabe)
+max-complexity = 10
+
+# Arquivos e diretórios a ignorar
+exclude =
+    .git,
+    __pycache__,
+    .venv,
+    venv,
+    .pytest_cache,
+    .tox,
+    .eggs,
+    *.egg,
+    build,
+    dist
+
+# Códigos de erro a ignorar
+# E203: Espaço antes de ':' (conflito com Black)
+# W503: Line break before binary operator (estilo preferido)
+ignore = E203, W503
+
+# Contagem de erros
+count = True
+
+# Mostrar código fonte do erro
+show-source = True
+
+# Estatísticas ao final
+statistics = True
